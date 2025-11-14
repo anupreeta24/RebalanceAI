@@ -107,12 +107,6 @@ pip install streamlit plotly yfinance pandas numpy requests praw python-dotenv
 pip install langchain>=1.0.0 langgraph>=0.1.0
 ```
 
-### 3. Run the Application
-```bash
-# Web interface
-streamlit run app.py
-```
-
 ## 📊 Usage Examples
 
 ### Single Stock Analysis
